@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>CV — عوض عبد العليم | ATS</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            :root {
+                --black: #0d0d0d;
+                --dark: #1a1a1a;
+                --mid: #3c3c3c;
+                --light: #666;
+                --rule: #c0c0c0;
+                --rule-light: #e4e4e4;
+                --white: #ffffff;
+                --W: 794px;
+            }
+
+            body {
+                font-family: "IBM Plex Sans Arabic", "Cairo", sans-serif;
+                background: #bfbdba;
+                direction: rtl;
+                text-align: right;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .page {
+                width: var(--W);
+                min-height: 1123px;
+                margin: 24px auto;
+                background: var(--white);
+                box-shadow: 0 4px 32px rgba(0, 0, 0, 0.22);
+                padding: 48px 54px 50px;
+            }
+
+            /* ── HEADER ── */
+            .hdr-name {
+                font-family: "Cairo", sans-serif;
+                font-size: 2rem;
+                font-weight: 900;
+                color: var(--black);
+                margin-bottom: 3px;
+            }
+
+            .hdr-role {
+                font-size: 0.73rem;
+                font-weight: 600;
+                color: var(--mid);
+                margin-bottom: 6px;
+            }
+
+            .hdr-rule {
+                width: 100%;
+                height: 2px;
+                background: var(--black);
+                margin: 6px 0 8px;
+            }
+
+            .hdr-contact {
+                font-size: 0.68rem;
+                color: var(--mid);
+                line-height: 2;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0 4px;
+            }
+
+            .hdr-contact span {
+                white-space: nowrap;
+            }
+
+            .sep {
+                color: var(--rule);
+                margin: 0 10px;
+            }
+
+            /* ── SECTION ── */
+            .sec {
+                margin-top: 20px;
+            }
+
+            .sec-title {
+                font-size: 0.72rem;
+                font-weight: 700;
+                color: var(--black);
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                border-bottom: 1.5px solid var(--black);
+                padding-bottom: 4px;
+                margin-bottom: 10px;
+                font-family: "Cairo", sans-serif;
+            }
+
+            .summary-text {
+                font-size: 0.71rem;
+                color: var(--mid);
+                line-height: 1.95;
+                text-align: justify;
+            }
+
+            /* ── EXPERIENCE ── */
+            .exp-entry {
+                margin-bottom: 13px;
+            }
+
+            .exp-top {
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                gap: 8px;
+            }
+
+            .exp-title {
+                font-size: 0.73rem;
+                font-weight: 700;
+                color: var(--black);
+            }
+
+            .exp-period {
+                font-size: 0.65rem;
+                color: var(--light);
+                white-space: nowrap;
+                flex-shrink: 0;
+            }
+
+            .exp-company {
+                font-size: 0.67rem;
+                color: var(--mid);
+                margin-bottom: 5px;
+                font-weight: 500;
+            }
+
+            .exp-bullets {
+                padding-right: 14px;
+                list-style: disc;
+            }
+
+            .exp-bullets li {
+                font-size: 0.67rem;
+                color: var(--mid);
+                line-height: 1.75;
+                margin-bottom: 1px;
+            }
+
+            /* ── TWO COLUMN LOWER ── */
+            .two-col {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 20px 36px;
+                margin-top: 20px;
+            }
+
+            /* ── PLAIN TEXT BLOCKS ── */
+            .plain-text {
+                font-size: 0.68rem;
+                color: var(--mid);
+                line-height: 2.1;
+            }
+
+            .plain-text strong {
+                color: var(--black);
+                font-weight: 700;
+            }
+
+            /* ── PERSONAL DATA GRID ── */
+            .pd-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 4px 20px;
+            }
+
+            .pd-row {
+                font-size: 0.67rem;
+                color: var(--mid);
+                line-height: 1.9;
+            }
+
+            .pd-row strong {
+                color: var(--black);
+                font-weight: 600;
+                margin-left: 4px;
+            }
+
+            /* ── COVER PAGE ── */
+            .cover-page {
+                min-height: 1123px !important;
+                background: #fff;
+                padding: 0 !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+            }
+
+            .cover-content {
+                color: #000;
+                max-width: 680px;
+                padding: 60px;
+                text-align: center;
+            }
+
+            .cover-title {
+                font-family: "Cairo", sans-serif;
+                font-size: 2.3rem;
+                font-weight: 900;
+                margin-bottom: 35px;
+                letter-spacing: 0.08em;
+            }
+
+            .cover-text {
+                font-size: 1rem;
+                line-height: 2.15;
+                text-align: center;
+                color: #000;
+            }
+
+            /* ── EDUCATION ── */
+            .edu-entry {
+                margin-bottom: 8px;
+            }
+
+            .edu-degree {
+                font-size: 0.7rem;
+                font-weight: 700;
+                color: var(--black);
+            }
+
+            .edu-detail {
+                font-size: 0.64rem;
+                color: var(--light);
+                line-height: 1.7;
+            }
+
+            /* ── FOOTER ── */
+
+            @media print {
+                body {
+                    background: transparent;
+                }
+                .page {
+                    margin: 0;
+                    box-shadow: none;
+                    min-height: unset;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- COVER PAGE -->
+        <div class="page cover-page">
+            <div class="cover-content">
+                <div class="cover-title">تعريف بطالب الوظيفة</div>
+                <p class="cover-text">
+                    حضرت للمملكة العربية السعودية بتاريخ 2/11/2008 لتدريب فنيين
+                    شركة الزامل والرشيد دورات تدريبية تابعة لمكتب العمل على
+                    دوائر التحكم واعمال التمديدات. عملت لمدة 15 عام في أعمال
+                    الصيانه بكبري المستشفيات الخاصة بالمدينة المنورة كفني كهرباء
+                    ومشرف على التسكين بالاضافه لبعض المهام الخاصة بصيانه السكن
+                    ومتابعة كافة فواتير الكهرباء والماء الخاصة به. عملت لمدة 3
+                    سنوات بفندق مركيور بجدة كمشرف وفني كهرباء بالإضافة إلى صيانة
+                    المكيفات واعمال الصيانة الخاصة بالسباكة والدهانات حتى
+                    المستجدات مثل تركيب جدران الجبس بورد وتقسيم الغرف ودهانها.
+                    لدى خبره في مجال الحاسب الآلي وخاصة برنامج الاكسل. أمتلك
+                    رخصة قيادة سارية المفعول وسيارة تحت امر صاحب العمل. لدى
+                    اشتراك في الهيئة الهندسية السعودية كفني كهرباء وإقامة قابلة
+                    للنقل. أتمتع بالقدرة على تحمل المسؤولية سواء الناحيه
+                    الإدارية أو الفنية والمبادرة في حل أي مشكله أو عطل دون النظر
+                    إلى نوع العطل أو التخصص سواء كان كهرباء أو مكيفات أو سباكة
+                    أو نجاره أو حتى تقسيم الغرف.
+                </p>
+            </div>
+        </div>
+
+        <!-- MAIN CV PAGE -->
+        <div class="page">
+            <!-- HEADER -->
+            <div class="hdr-name">عوض عبد العليم عطيه جاد نميس</div>
+            <div class="hdr-role">
+                مشرف و فني صيانة عام &nbsp;|&nbsp; الفنادق والمنشآت الصحية
+            </div>
+            <div class="hdr-rule"></div>
+            <div class="hdr-contact">
+                <span>0537941192</span><span class="sep">|</span>
+                <span>awadabdelalimat@gmail.com</span><span class="sep">|</span>
+                <span>المملكة العربية السعودية</span><span class="sep">|</span>
+                <span>رقم الإقامة: 2261304220 — قابلة للنقل</span
+                ><span class="sep">|</span> <span>رخصة القيادة: سارية</span
+                ><span class="sep">|</span>
+                <span>هيئة هندسية: 456740 (سارية)</span>
+            </div>
+
+            <!-- SUMMARY -->
+            <div class="sec">
+                <div class="sec-title">الملخص المهني</div>
+                <p class="summary-text">
+                    مشرف صيانة عام بخبرة 18 عامًا في قيادة فرق الصيانة
+                    الكهربائية والميكانيكية بالفنادق الدولية والمستشفيات الكبرى
+                    داخل المملكة العربية السعودية. يتمتع بكفاءة عالية في تطبيق
+                    برامج الصيانة الوقائية والتصحيحية، وتصميم دوائر التحكم
+                    الأوتوماتيكية، وإدارة أنظمة التكييف المركزي HVAC، مع سجل
+                    موثّق في ضمان الامتثال لمعايير السلامة الدولية OHSAS 18001
+                    والجودة ISO 9001 وتحقيق التشغيل المستمر 24/7.
+                </p>
+            </div>
+
+            <!-- EXPERIENCE -->
+            <div class="sec">
+                <div class="sec-title">الخبرة العملية</div>
+
+                <div class="exp-entry">
+                    <div class="exp-top">
+                        <span class="exp-title">مشرف صيانة</span>
+                        <span class="exp-period">2023 – 2026</span>
+                    </div>
+                    <div class="exp-company">
+                        فندق ميركيور الحمراء &nbsp;·&nbsp; جدة
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>
+                            الإشراف الكامل على الصيانة الكهربائية والميكانيكية
+                            وأنظمة التكييف المركزي HVAC في الفندق
+                        </li>
+                        <li>
+                            قيادة فريق فنيين متعدد التخصصات وضمان الاستجابة
+                            الفورية لجميع بلاغات الأعطال
+                        </li>
+                        <li>
+                            تصميم وتطبيق جدول الصيانة الوقائية وضمان التشغيل
+                            المستمر 24/7 بمعدل توقف صفري
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="exp-entry">
+                    <div class="exp-top">
+                        <span class="exp-title">مشرف الصيانة العامة</span>
+                        <span class="exp-period">2021 – 2023</span>
+                    </div>
+                    <div class="exp-company">
+                        فندق الحرم &nbsp;·&nbsp; المدينة المنورة
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>
+                            قيادة مشاريع التطوير والتحديث الشامل للبنية التحتية
+                            الكهربائية والميكانيكية
+                        </li>
+                        <li>
+                            تنسيق أعمال المقاولين الخارجيين وإعداد التقارير
+                            الشهرية للإدارة العليا
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="exp-entry">
+                    <div class="exp-top">
+                        <span class="exp-title"
+                            >مشرف صيانة وفني كهرباء أول</span
+                        >
+                        <span class="exp-period"
+                            >2009 – 2021 &nbsp;(12 عامًا)</span
+                        >
+                    </div>
+                    <div class="exp-company">
+                        مستشفى الدار قباء &nbsp;·&nbsp; جدة
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>
+                            الإشراف على الصيانة الكهربائية الشاملة في منشأة صحية
+                            تضم أكثر من 200 سرير
+                        </li>
+                        <li>
+                            تصميم لوحات التوزيع الكهربائي ودوائر التحكم
+                            الأوتوماتيكية وفق المعايير الدولية
+                        </li>
+                        <li>
+                            بناء وإدارة فريق الفنيين وفق معايير السلامة OHSAS
+                            18001 والجودة ISO 9001
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="exp-entry">
+                    <div class="exp-top">
+                        <span class="exp-title">مدرب صناعي معتمد</span>
+                        <span class="exp-period">2008 – 2009</span>
+                    </div>
+                    <div class="exp-company">
+                        الأكاديمية السعودية للغات والتدريب &nbsp;·&nbsp; الدمام
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>
+                            تدريب فنيي الزامل والرشيد على الكهرباء الصناعية
+                            ودوائر التحكم الأوتوماتيكية
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="exp-entry">
+                    <div class="exp-top">
+                        <span class="exp-title">مدرس كهرباء صناعية</span>
+                        <span class="exp-period"
+                            >1998 – 2008 &nbsp;(10 سنوات)</span
+                        >
+                    </div>
+                    <div class="exp-company">
+                        مدرسة بلطيم الثانوية الصناعية &nbsp;·&nbsp; مصر
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>
+                            تدريس الكهرباء الصناعية النظرية والعملية وإعداد
+                            المناهج الفنية للمرحلة الثانوية
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- EDUCATION -->
+            <div class="sec">
+                <div class="sec-title">التعليم</div>
+                <div class="edu-entry">
+                    <div class="edu-degree">
+                        دبلوم فني صناعي — تخصص كهرباء (إصلاح وصيانة المعدات)
+                    </div>
+                    <div class="edu-detail">تقدير جيد &nbsp;·&nbsp; 1998</div>
+                </div>
+                <div class="edu-entry">
+                    <div class="edu-degree">
+                        معهد إعداد المعلمين — شعبة كهرباء
+                    </div>
+                    <div class="edu-detail">نظري وعملي</div>
+                </div>
+            </div>
+
+            <!-- TWO COLUMN LOWER -->
+            <div class="two-col">
+                <div>
+                    <div
+                        class="sec-title"
+                        style="
+                            font-size: 0.72rem;
+                            font-weight: 700;
+                            color: var(--black);
+                            letter-spacing: 0.12em;
+                            text-transform: uppercase;
+                            border-bottom: 1.5px solid var(--black);
+                            padding-bottom: 4px;
+                            margin-bottom: 10px;
+                            font-family: &quot;Cairo&quot;, sans-serif;
+                        "
+                    >
+                        المهارات
+                    </div>
+                    <div class="plain-text">
+                        <strong>الأنظمة الكهربائية:</strong> لوحات التوزيع،
+                        دوائر التحكم، الطاقة الكهربائية<br />
+                        <strong>التحكم الأوتوماتيكي:</strong> PLC، دوائر تحكم
+                        صناعية<br />
+                        <strong>التكييف والميكانيكا:</strong> HVAC، مضخات، معدات
+                        ميكانيكية<br />
+                        <strong>البنية التحتية:</strong> سباكة، شبكات مياه، صرف
+                        صحي<br />
+                        <strong>الإدارة:</strong> صيانة وقائية، قيادة فرق، جدولة
+                        أعمال<br />
+                        <strong>الوثائق:</strong> قراءة المخططات الهندسية، إعداد
+                        التقارير<br />
+                        <strong>السلامة:</strong> OHSAS 18001، ISO 9001، إجراءات
+                        الطوارئ
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="sec-title"
+                        style="
+                            font-size: 0.72rem;
+                            font-weight: 700;
+                            color: var(--black);
+                            letter-spacing: 0.12em;
+                            text-transform: uppercase;
+                            border-bottom: 1.5px solid var(--black);
+                            padding-bottom: 4px;
+                            margin-bottom: 10px;
+                            font-family: &quot;Cairo&quot;, sans-serif;
+                        "
+                    >
+                        الشهادات والاعتمادات
+                    </div>
+                    <div class="plain-text">
+                        هيئة المهندسين السعودية — رقم 456740 (سارية)<br />
+                        فني كهرباء معتمد<br />
+                        رخصة قيادة سارية في المملكة<br />
+                        إقامة قابلة للنقل — 2261304220
+                    </div>
+
+                    <div
+                        class="sec-title"
+                        style="
+                            font-size: 0.72rem;
+                            font-weight: 700;
+                            color: var(--black);
+                            letter-spacing: 0.12em;
+                            text-transform: uppercase;
+                            border-bottom: 1.5px solid var(--black);
+                            padding-bottom: 4px;
+                            margin-bottom: 10px;
+                            margin-top: 16px;
+                            font-family: &quot;Cairo&quot;, sans-serif;
+                        "
+                    >
+                        اللغات
+                    </div>
+                    <div class="plain-text">
+                        العربية — لغة أم<br />
+                        الإنجليزية — مستوى جيد
+                    </div>
+
+                    <div
+                        class="sec-title"
+                        style="
+                            font-size: 0.72rem;
+                            font-weight: 700;
+                            color: var(--black);
+                            letter-spacing: 0.12em;
+                            text-transform: uppercase;
+                            border-bottom: 1.5px solid var(--black);
+                            padding-bottom: 4px;
+                            margin-bottom: 10px;
+                            margin-top: 16px;
+                            font-family: &quot;Cairo&quot;, sans-serif;
+                        "
+                    >
+                        البيانات الشخصية
+                    </div>
+                    <div class="pd-grid">
+                        <div class="pd-row"><strong>الجنسية:</strong> مصري</div>
+                        <div class="pd-row">
+                            <strong>تاريخ الميلاد:</strong> 6 أكتوبر 1978
+                        </div>
+                        <div class="pd-row">
+                            <strong>رقم الإقامة:</strong> 2261304220
+                        </div>
+                        <div class="pd-row">
+                            <strong>نوع الإقامة:</strong> قابلة للنقل
+                        </div>
+                        <div class="pd-row">
+                            <strong>رخصة القيادة:</strong> سارية
+                        </div>
+                        <div class="pd-row">
+                            <strong>الحالة الاجتماعية:</strong> متزوج
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
